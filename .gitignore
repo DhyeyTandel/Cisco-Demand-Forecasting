@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.ipynb_checkpoints/
+.DS_Store
+*.html
+fy26_q2_full_model_files/
